@@ -6,6 +6,7 @@
 import os
 import shutil
 
+
 def setup_env():
     """设置环境配置"""
     print("🔧 古文写作助手环境配置工具")

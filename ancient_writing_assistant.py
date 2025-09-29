@@ -1,6 +1,7 @@
 import os
+
 import lazyllm
-from lazyllm import Retriever, Document, OnlineEmbeddingModule
+from lazyllm import Document, OnlineEmbeddingModule, Retriever
 
 # 尝试加载 .env 文件
 try:
@@ -71,7 +72,7 @@ class AncientWritingAssistant:
         Args:
             request (str): 写作需求描述
         """
-        print(f"📝 开始创作...")
+        print("📝 开始创作...")
         print(f"   需求: {request}")
 
         # 检索相关资料
